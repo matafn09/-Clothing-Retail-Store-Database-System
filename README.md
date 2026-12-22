@@ -28,6 +28,7 @@ Normalize: we analyzed functional dependencies and redesigned the schema to 3NF/
 Normalized schema
 
 What I Learned
+
 Turning real-world store activities into related tables
 Using constraints to stop bad data from being saved
 Writing queries that join and summarize data
@@ -35,6 +36,7 @@ Finding partial and transitive dependencies and removing them
 Working on a shared project with a team
 
 How It Can Be Improved
+
 Ask for the database password once per session instead of for every query
 Format the query output so each row fits on one line
 Update stock automatically after a purchase or refund
